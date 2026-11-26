@@ -1,0 +1,47 @@
+{
+  "name": "elevare",
+  "version": "2.2.0",
+  "private": true,
+  "description": "A calm focus timer with a study log, calendar and trends.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "package": "electron-forge package",
+    "make": "electron-forge make",
+    "test": "node --test tests/*.test.js",
+    "build": "python3 tools/build_standalone.py"
+  },
+  "config": {
+    "forge": {
+      "packagerConfig": {
+        "asar": true,
+        "executableName": "elevare"
+      },
+      "makers": [
+        {
+          "name": "@electron-forge/maker-squirrel",
+          "config": {
+            "name": "elevare",
+            "authors": "Jaisal Raj Sharma",
+            "owners": "Jaisal Raj Sharma",
+            "description": "A calm focus timer with a study log, calendar and trends."
+          }
+        },
+        {
+          "name": "@electron-forge/maker-zip",
+          "platforms": [
+            "win32"
+          ]
+        }
+      ]
+    }
+  },
+  "devDependencies": {
+    "@electron-forge/cli": "^8.0.1",
+    "@electron-forge/maker-squirrel": "^8.0.1",
+    "@electron-forge/maker-zip": "^8.0.1",
+    "electron": "^45.5.0"
+  },
+  "author": "Jaisal Raj Sharma"
+}
+```[cite: 13]
